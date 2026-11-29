@@ -121,7 +121,7 @@ Apache-2.0. The files in `pi05/` are modified from [openpi](https://github.com/P
 ## Citation
 
 ```bibtex
-@article{lee2026epsilontilde,
+@article{lee2026widetilde,
   title   = {$\widetilde{\varepsilon}$: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?},
   author  = {Lee, Junmyeong and Shin, Dongmin and Jeon, Wooseok and Lee, JunGyu and Shin, Seunghyun and Jeon, Hae-Gon},
   journal = {arXiv preprint arXiv:2611.33816},
